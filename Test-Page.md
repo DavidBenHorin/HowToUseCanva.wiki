@@ -2,7 +2,7 @@
 
 <div align="left">
 <a href="https://www.youtube.com/watch?v=Lq_uw9OWugg">
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/97d2b1a648e0b2d8bc4c919f02941384d5b75e7b/Create%20with%20Canva.png" style="width:100%">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/97d2b1a648e0b2d8bc4c919f02941384d5b75e7b/Create%20with%20Canva.png" style="width:80%, margin-left: 10%">
 </a>
 </div>
 
