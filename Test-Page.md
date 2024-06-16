@@ -1,9 +1,10 @@
 ![300 Marketing Solutions for your AI Content Needs]( https://github.com/DavidBenHorin/HowToUseCanva/blob/482c591643f1e2372f0e72b732b723fd6f547df9/Company%20Logo%20(Presentation).jpg)
 
-<div align=”left”>
-<a href=”https://www.youtube.com/watch?v=Lq_uw9OWugg”>
-<img src=” https://github.com/DavidBenHorin/HowToUseCanva/blob/97d2b1a648e0b2d8bc4c919f02941384d5b75e7b/Create%20with%20Canva.png” style=”width:100%”>
+<div align="left">
+<a href="https://www.youtube.com/watch?v=Lq_uw9OWugg">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/97d2b1a648e0b2d8bc4c919f02941384d5b75e7b/Create%20with%20Canva.png" style="width:100%">
 </a>
+</div>
 
 | Service | What you Receive |
 --- | ---
