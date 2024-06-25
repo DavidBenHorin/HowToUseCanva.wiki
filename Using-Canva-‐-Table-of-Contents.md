@@ -1,5 +1,5 @@
-## Using Canva
-1. [Home Page](https://github.com/DavidBenHorin/HowToUseCanva/wiki)
+## Getting Started
+1. [Create a New Design in Canva](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Create-a-New-Design-in-Canva)
 2. [Test Page](Test-Page)
 
 
