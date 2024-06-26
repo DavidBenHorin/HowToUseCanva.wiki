@@ -4,7 +4,7 @@ Start by going to the following page: [https://www.canva.com/projects](https://w
 
 Click on the option “**Folders**” which is highlighted in green:
 
-[](https://github.com/DavidBenHorin/HowToUseCanva/blob/1f76d43b12d3afd2f9a3331353d8b5041aa9c4e0/setting-up-a-file-system-1.png)
+![](https://github.com/DavidBenHorin/HowToUseCanva/blob/1f76d43b12d3afd2f9a3331353d8b5041aa9c4e0/setting-up-a-file-system-1.png)
 
 You will be directed to the folders page. 
 
@@ -14,7 +14,7 @@ Here, you can see the folders already made. Click on any of them to see the desi
 
 At the top right corner of this “**Folders**” page, is an option to create a new folder. 
 
-[](https://github.com/DavidBenHorin/HowToUseCanva/blob/1f76d43b12d3afd2f9a3331353d8b5041aa9c4e0/setting-up-a-file-system-2.png)
+![](https://github.com/DavidBenHorin/HowToUseCanva/blob/1f76d43b12d3afd2f9a3331353d8b5041aa9c4e0/setting-up-a-file-system-2.png)
 
 **Moving Design Files to Folders**
 
@@ -22,4 +22,4 @@ When you go into your Projects section, which you can arrive at by clicking the 
 
 To move them to a folder, hover over the small image of the design with your mouse and in the top right of the image will appear a … box. Click on the box to see a pop-up menu appear with an option to “Move to Folder”
 
-[](https://github.com/DavidBenHorin/HowToUseCanva/blob/1f76d43b12d3afd2f9a3331353d8b5041aa9c4e0/setting-up-a-file-system-3.png)
+![](https://github.com/DavidBenHorin/HowToUseCanva/blob/1f76d43b12d3afd2f9a3331353d8b5041aa9c4e0/setting-up-a-file-system-3.png)
