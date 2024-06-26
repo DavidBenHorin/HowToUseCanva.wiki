@@ -30,3 +30,5 @@ Click on any option from the pictures you see, and they will appear on a new pag
 **Finding the Trending Templates**
 
 Another way to find templates is to look for what Canva is highlighting. By going to the page [https://www.canva.com/templates/](https://www.canva.com/templates/), you will see the templates that are trending in Canva, all categorized by the most popular types of content (social media, videos, whiteboards, Instagram posts, flyers, and more.)
+
+[Return to Table of Contents](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents)
