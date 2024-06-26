@@ -1,6 +1,6 @@
 ## Getting Started
 1. [Create a New Design in Canva](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Create-a-New-Design-in-Canva)
-2. [Test Page](Test-Page)
+2. [Naming Your Projects](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Naming-Your-Projects)
 
 
 
