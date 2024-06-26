@@ -11,3 +11,5 @@ For example, I entered “LinkedIn,” and here are my options:
 ![Create a New Design in Canva](https://github.com/DavidBenHorin/HowToUseCanva/blob/59c944049d7c65c30d881dbc805a7411c3eb0e8e/new-design-in-canva-2.png)
 
 For any design, you have a lot of options to choose from. 
+
+[Return to Table of Contents](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents)
