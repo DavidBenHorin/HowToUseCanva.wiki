@@ -2,6 +2,24 @@ You can create a system of folders to organize your designs, similar to the file
 
 Start by going to the following page: [https://www.canva.com/projects](https://www.canva.com/projects)
 
-Click on the option “Folders” which is highlighted in green:
+Click on the option “**Folders**” which is highlighted in green:
 
+[](https://github.com/DavidBenHorin/HowToUseCanva/blob/1f76d43b12d3afd2f9a3331353d8b5041aa9c4e0/setting-up-a-file-system-1.png)
 
+You will be directed to the folders page. 
+
+IMG
+
+Here, you can see the folders already made. Click on any of them to see the designs each folder is holding. 
+
+At the top right corner of this “**Folders**” page, is an option to create a new folder. 
+
+[](https://github.com/DavidBenHorin/HowToUseCanva/blob/1f76d43b12d3afd2f9a3331353d8b5041aa9c4e0/setting-up-a-file-system-2.png)
+
+**Moving Design Files to Folders**
+
+When you go into your Projects section, which you can arrive at by clicking the Projects button at the left side of your screen, or going to: https://www.canva.com/projects, you will see all of your files that you didn’t assign a folder. 
+
+To move them to a folder, hover over the small image of the design with your mouse and in the top right of the image will appear a … box. Click on the box to see a pop-up menu appear with an option to “Move to Folder”
+
+[](https://github.com/DavidBenHorin/HowToUseCanva/blob/1f76d43b12d3afd2f9a3331353d8b5041aa9c4e0/setting-up-a-file-system-3.png)
