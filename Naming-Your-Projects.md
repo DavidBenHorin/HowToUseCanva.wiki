@@ -15,3 +15,5 @@ You can also see your projects by clicking the **Projects** option at the left s
 IMG
 
 You can open several projects at once. Each time you open a new project, Canva will open up a new tab. 
+
+[Return to Table of Contents](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents)
