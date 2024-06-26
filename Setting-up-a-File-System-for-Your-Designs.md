@@ -23,3 +23,5 @@ When you go into your **Projects** section, which you can arrive at by clicking 
 To move them to a folder, hover over the small image of the design with your mouse, and in the top right of the image will appear a … box. Click on the box to see a pop-up menu appear with an option to “**Move to Folder**”
 
 ![](https://github.com/DavidBenHorin/HowToUseCanva/blob/1f76d43b12d3afd2f9a3331353d8b5041aa9c4e0/setting-up-a-file-system-3.png)
+
+[Return to Table of Contents](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents)
