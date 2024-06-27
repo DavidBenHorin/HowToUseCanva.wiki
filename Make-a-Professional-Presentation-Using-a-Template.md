@@ -1,4 +1,4 @@
-**Step 1**: Go to the home page [](https://www.canva.com/), and at the top right, click the **Create a Design** button. 
+**Step 1**: Go to the home page ([https://www.canva.com/](https://www.canva.com/)), and at the top right, click the **Create a Design** button. 
 
 A drop-down window will appear. At the top will be a text field. Type “Presentation”
 
