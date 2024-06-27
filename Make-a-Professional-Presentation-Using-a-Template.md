@@ -16,6 +16,7 @@ Canva gives you more focused options.
 
 Canva will take you to the canvas page where you can start editing the presentation that you choose. 
 
+[Return to Table of Contents](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents)
 IMG
 
 **Step 3**: Click one of the presentation templates shown, and it will be your default presentation. From here, you can edit each page to your choosing. You can duplicate pages, delete pages, and rearrange pages to set up your presentation from the template you choose. 
