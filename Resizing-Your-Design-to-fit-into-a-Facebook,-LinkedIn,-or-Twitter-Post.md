@@ -20,3 +20,4 @@ Select the option you want.
 
 Make sure to check that everything is still in its place.
 
+[Return to Table of Contents](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents)
