@@ -2,13 +2,13 @@
 
 A drop-down window will appear. At the top will be a text field. Type “Presentation”
 
-![](https://github.com/DavidBenHorin/HowToUseCanva/blob/0b8aa407f97e314d1e876e5c2335cf3e3dc13014/working-with-templates-1.png)
+![](https://github.com/DavidBenHorin/HowToUseCanva/blob/202a19fff4cf948ffd7ca3d4bea88dc22210c9b3/presentation-using-a-template-1.png)
 
 The autofill will give you plenty of options to choose from. 
 
 You can get more specific. Here, I entered in the text field “a business presentation for a high-tech company”
 
-![](https://github.com/DavidBenHorin/HowToUseCanva/blob/0b8aa407f97e314d1e876e5c2335cf3e3dc13014/working-with-templates-2.png)
+![](https://github.com/DavidBenHorin/HowToUseCanva/blob/202a19fff4cf948ffd7ca3d4bea88dc22210c9b3/presentation-using-a-template-2.png)
 
 Canva gives you more focused options. 
 
@@ -16,7 +16,7 @@ Canva gives you more focused options.
 
 Canva will take you to the canvas page where you can start editing the presentation that you choose. 
 
-![](https://github.com/DavidBenHorin/HowToUseCanva/blob/0b8aa407f97e314d1e876e5c2335cf3e3dc13014/working-with-templates-3.png)
+![](https://github.com/DavidBenHorin/HowToUseCanva/blob/202a19fff4cf948ffd7ca3d4bea88dc22210c9b3/presentation-using-a-template-3.png)
 
 **Step 3**: Click one of the presentation templates shown, and it will be your default presentation. From here, you can edit each page to your choosing. You can duplicate pages, delete pages, and rearrange pages to set up your presentation from the template you choose. 
 
