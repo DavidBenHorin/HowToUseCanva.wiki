@@ -6,5 +6,9 @@
 5. [Make a Professional Presentation Using a Template](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Make-a-Professional-Presentation-Using-a-Template)
 6. [Resizing Your Design to fit into a Facebook, LinkedIn, or Twitter Post](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Resizing-Your-Design-to-fit-into-a-Facebook,-LinkedIn,-or-Twitter-Post)
 7. [Undo a Mistake](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Undo-a-Mistake)
+8. [Where to get Tech Support](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Where-to-get-Tech-Support)
+
+## The Basics of Your Design
+
 
 **[Canva AI Features](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-AI-Features-%E2%80%90-Table-of-Contents)**
