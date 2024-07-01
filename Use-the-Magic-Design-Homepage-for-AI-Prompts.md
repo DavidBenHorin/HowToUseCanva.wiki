@@ -1,5 +1,4 @@
 Start at the **Magic Studio** homepage:
-
 [https://www.canva.com/magic-home](https://www.canva.com/magic-home)
 
 
