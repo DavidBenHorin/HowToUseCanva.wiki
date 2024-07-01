@@ -1,6 +1,6 @@
 # Getting Started #
 
-1. [Access Magic Studio to see all AI Features in One Place](#)
+1. [Access Magic Studio to see all AI Features in One Place](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Access-Magic-Studio-to-see-all-AI-Features-in-One-Place)
 2. [Starting Out with ChatGPT](#)
 
 
