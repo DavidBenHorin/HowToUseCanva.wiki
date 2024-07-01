@@ -1,3 +1,5 @@
+# Getting Started #
+
 1. [Access Magic Studio to see all AI Features in One Place](#)
 2. [Starting Out with ChatGPT](#)
 
