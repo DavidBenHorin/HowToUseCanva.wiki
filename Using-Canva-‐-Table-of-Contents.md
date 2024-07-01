@@ -11,4 +11,4 @@
 ## The Basics of Your Design
 
 
-**[Canva AI Features](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-AI-Features-%E2%80%90-Table-of-Contents)**
+**[Canva AI Features](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-AI-%E2%80%90-Table-of-Contents)**
