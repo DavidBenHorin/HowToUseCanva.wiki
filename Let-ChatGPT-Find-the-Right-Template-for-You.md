@@ -38,4 +38,4 @@ I will choose the first option and replace the picture with my chocolate rabbit 
 
 ![](https://github.com/DavidBenHorin/HowToUseCanva/blob/a2d5e09db141b15db1997be61fe2f606f190ff51/use-chatgtp-canvagpt-4.png)
 
-[Return to Canva AI Table of Contents](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-AI-%E2%80%90-Table-of-Contents)
+**[Return to Canva AI Table of Contents](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-AI-%E2%80%90-Table-of-Contents)**
