@@ -4,4 +4,4 @@
 2. [Starting Out with ChatGPT](#)
 
 
-[See Table of Contents for Canva](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents)
+**[See Table of Contents for Canva](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents)**
