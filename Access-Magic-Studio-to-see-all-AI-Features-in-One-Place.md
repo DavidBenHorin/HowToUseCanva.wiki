@@ -1,7 +1,14 @@
 There are two ways to access the Canva AI features:
 
-**One:** At the following page, you can access all AI features and primers on how to use them:
+**One:** 
+
+At the following page, you can access all AI features and primers on how to use them:
 **[https://www.canva.com/magic-home](https://www.canva.com/magic-home)**
+
+**Two:** Step 1: 
+
+Open up any Canvas page containing any design or project you are working on. Here, I opened up a “social media post” where I am using a Canva template to work with,
+
 
 
 
