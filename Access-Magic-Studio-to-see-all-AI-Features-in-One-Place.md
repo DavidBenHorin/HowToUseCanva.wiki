@@ -13,7 +13,14 @@ Open up any Canvas page containing any design or project you are working on. Her
 
 ![](https://github.com/DavidBenHorin/HowToUseCanva/blob/525ac6e3cba67d6697200b491ea329bacb705ac4/canva-ai-find-features-1.png)
 
+**Step 2:** Click on an element within the canvas. Here, I clicked on the image in the center. Once you do, in the top left corner, an option called “Edit Image” will appear. 
 
+**Step 3:** Click on it. 
 
+![](https://github.com/DavidBenHorin/HowToUseCanva/blob/525ac6e3cba67d6697200b491ea329bacb705ac4/canva-ai-find-features-2.png)
 
-[Return to Canva AI Table of Contents](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-AI-%E2%80%90-Table-of-Contents)
+The options for using the **Magic Studio** will appear on the left side of the screen, right next to your canvas design. 
+
+![](https://github.com/DavidBenHorin/HowToUseCanva/blob/525ac6e3cba67d6697200b491ea329bacb705ac4/canva-ai-find-features-2.png)
+
+**[Return to Canva AI Table of Contents](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-AI-%E2%80%90-Table-of-Contents)**
