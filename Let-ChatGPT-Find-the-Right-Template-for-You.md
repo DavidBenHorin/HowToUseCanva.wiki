@@ -14,3 +14,20 @@ Upload your picture in the prompt itself, and ask it for advice in your prompt.
 
 Here is the picture I am using,
 
+![](https://github.com/DavidBenHorin/HowToUseCanva/blob/2f7253d88f75ef049571b6c3aedf2b6c38c1f47f/use-chatgtp-canvagpt-1.png)
+
+Add your prompt:
+
+![](https://github.com/DavidBenHorin/HowToUseCanva/blob/2f7253d88f75ef049571b6c3aedf2b6c38c1f47f/use-chatgtp-canvagpt-2.png)
+
+ChatGPT will give you options for templates you can use to get started. 
+
+![](https://github.com/DavidBenHorin/HowToUseCanva/blob/2f7253d88f75ef049571b6c3aedf2b6c38c1f47f/use-chatgtp-canvagpt-3.png)
+
+You can see in the top left corner that ChatGPT used the Canva Plugin. For the two templates you have to choose from, you can click on either image and you will be directed to the page in Canva that has this template. Once the template is on a Canva Canvas page, you can replace the template’s picture with your own (in this case, the chocolate rabbit). 
+
+I will choose the first option and replace the picture with my chocolate rabbit along with some other simple changes to the basic template. 
+
+![](https://github.com/DavidBenHorin/HowToUseCanva/blob/2f7253d88f75ef049571b6c3aedf2b6c38c1f47f/use-chatgtp-canvagpt-4.png)
+
+[Return to Canva AI Table of Contents](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-AI-%E2%80%90-Table-of-Contents)
