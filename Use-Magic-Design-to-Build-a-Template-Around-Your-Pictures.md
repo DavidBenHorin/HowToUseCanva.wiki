@@ -2,8 +2,6 @@
 
 <img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/14bedbfb0dd2398806930f8d29ff80d59c390ccf/build-a-template-around-your-pictures-1.png" width="500"/>
 
-![](https://github.com/DavidBenHorin/HowToUseCanva/blob/14bedbfb0dd2398806930f8d29ff80d59c390ccf/build-a-template-around-your-pictures-1.png)
-
 **Step 2**: Make sure the search bar is set to **Templates**. Then click at the bottom left of the box **Start from media**.
 
 The following menu will appear:
