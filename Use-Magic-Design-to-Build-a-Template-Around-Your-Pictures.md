@@ -8,7 +8,17 @@ The following menu will appear:
 
 ![](https://github.com/DavidBenHorin/HowToUseCanva/blob/7441eb2a3ad2c31ea3201a9cf4728d8ddd2d9dc4/build-a-template-around-your-pictures-2.png)
 
+**Step 3**: Start by uploading a picture and watching Canva AI create several recommended templates around it. 
+
+I uploaded a picture of the beautiful Jezreel Valley, and it gave me these options:
+
 ![](https://github.com/DavidBenHorin/HowToUseCanva/blob/7441eb2a3ad2c31ea3201a9cf4728d8ddd2d9dc4/build-a-template-around-your-pictures-3.png)
+
+I can click on one and edit everything. Using a brand kit, I can adjust for my fonts, styles, and colors. 
+
+You can also click on the **Category** tab and pick any template. Along with the standard options you get for templates, there will be a top row of **magic design** that shows templates with your photos. 
+
+As you can see here, you have lots of templates to choose from:
 
 ![](https://github.com/DavidBenHorin/HowToUseCanva/blob/7441eb2a3ad2c31ea3201a9cf4728d8ddd2d9dc4/build-a-template-around-your-pictures-4.png)
 
