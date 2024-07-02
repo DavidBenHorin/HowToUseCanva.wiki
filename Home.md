@@ -1,1 +1,2 @@
-Welcome to the HowToUseCanva wiki!
+1. [Using Canva](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents) - Table of Contents
+2. [Using Canva AI](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-AI-%E2%80%90-Table-of-Contents) - Table of Contents
