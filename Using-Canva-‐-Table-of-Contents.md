@@ -11,5 +11,6 @@
 ## The Basics of Your Design
 1. [Designing a Logo from a Template](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Designing-a-Logo-from-a-Template)
 2. [Layers, Elements, Format Tab for Each Element](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Layers,-Elements,-Format-Tab-for-Each-Element)
+3. [Using Lines and Shapes](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Lines-and-Shapes)
 
 **[Canva AI Features](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-AI-%E2%80%90-Table-of-Contents)**
