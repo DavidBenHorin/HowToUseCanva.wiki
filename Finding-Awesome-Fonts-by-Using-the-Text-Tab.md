@@ -2,7 +2,7 @@ Let’s go to the Canvas Design page. Here, we have a banner for an event about 
 
 By going to the sidebar and clicking the **Text** option, you can add all sorts of fonts.
 
-![](https://github.com/DavidBenHorin/HowToUseCanva/blob/5a97f7161d04c5ef939e872b3ee53ee4317b0835/using-the-text-tab.png)
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/5a97f7161d04c5ef939e872b3ee53ee4317b0835/using-the-text-tab.png" width="700">
 
 You can use any of the options Canva gives you at the bottom of the window that appears. Simply click on any of these boxes and the font will appear inside your Canvas Design. You can change the size of the font, the color, and the wording. 
 
