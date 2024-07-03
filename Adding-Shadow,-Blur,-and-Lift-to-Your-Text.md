@@ -2,9 +2,11 @@ When you click the text element in your project, the formatting tools for text a
 
 <img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/183173c992fd712f7700afaa289e9e7e6483e9fd/adding-shadow-blur-lift-1.png" width="600">
 
+
 This is the window that appears:
 
 <img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/183173c992fd712f7700afaa289e9e7e6483e9fd/adding-shadow-blur-lift-2.png" width="600">
+
 
 You can change the style and appearance of the selected text to any of these options. 
 
