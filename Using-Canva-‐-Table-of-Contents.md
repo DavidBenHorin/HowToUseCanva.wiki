@@ -13,5 +13,6 @@
 2. [Layers, Elements, Format Tab for Each Element](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Layers,-Elements,-Format-Tab-for-Each-Element)
 3. [Using Lines and Shapes](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Lines-and-Shapes)
 4. [Finding Awesome Fonts by Using the Text Tab](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Finding-Awesome-Fonts-by-Using-the-Text-Tab)
+5. [Adding Shadow, Blur, and Lift to Your Text](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Adding-Shadow,-Blur,-and-Lift-to-Your-Text)
 
 **[Canva AI Features](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-AI-%E2%80%90-Table-of-Contents)**
