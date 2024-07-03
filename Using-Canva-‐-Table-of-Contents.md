@@ -9,6 +9,6 @@
 8. [Where to get Tech Support](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Where-to-get-Tech-Support)
 
 ## The Basics of Your Design
-
+1. [Common Designs and Features](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Common-Designs-and-Features)
 
 **[Canva AI Features](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-AI-%E2%80%90-Table-of-Contents)**
