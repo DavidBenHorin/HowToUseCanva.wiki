@@ -28,4 +28,4 @@ Up top, I have buttons to further filter my search into â€œProperty Management,â
 
 Just below are my logos. Click on the one you like and it will automatically appear in the main Canvas Design section. You can click on any element of the logo and change it to your specific needs. 
 
-
+[Return to Table of Contents](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents)
