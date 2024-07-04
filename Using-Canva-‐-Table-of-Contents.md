@@ -22,4 +22,4 @@
 2. [Accessing Multiple Libraries of Photos and Graphics for Your Design](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Accessing-Multiple-Libraries-of-Photos-and-Graphics-for-your-Design)
 3. [Adjusting the Brightness, Color Saturation, and Greyscale of an Image](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Adjusting-the-Brightness,-Color-Saturation,-and-Greyscale-of-an-Image)
 
-**[Canva AI Features](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-AI-%E2%80%90-Table-of-Contents)**
+**[See Table of Contents for Canva AI Features](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-AI-%E2%80%90-Table-of-Contents)**
