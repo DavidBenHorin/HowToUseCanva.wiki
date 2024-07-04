@@ -12,7 +12,7 @@ You can take any font from anywhere and include it in your Canva work.
 
 **Step 5**: in the small window that appears, click the option **upload a font**. 
 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/11262aef97c73e2544beed429aa9eafc6ba5e89b/adding-fonts-to-canva-2.png" width="300">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/11262aef97c73e2544beed429aa9eafc6ba5e89b/adding-fonts-to-canva-2.png" width="600">
 
 **Step 6**: In the final window, click **+ Add New**. Your local drive will appear. Find your .ttf file and click on it. It will upload to your Canva. 
 
