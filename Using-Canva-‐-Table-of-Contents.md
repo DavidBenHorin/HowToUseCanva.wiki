@@ -14,5 +14,13 @@
 3. [Using Lines and Shapes](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Lines-and-Shapes)
 4. [Finding Awesome Fonts by Using the Text Tab](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Finding-Awesome-Fonts-by-Using-the-Text-Tab)
 5. [Adding Shadow, Blur, and Lift to Your Text](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Adding-Shadow,-Blur,-and-Lift-to-Your-Text)
+6. [Animating Your Text]()
+7. [Adding Fonts to Your Canva from the Internet]()
+
+## Managing and Enhancing Images and Videos:
+1. [Use Your Own Photos to Make a Design Template]()
+2. [Accessing Multiple Libraries of Photos and Graphics for Your Design]()
+3. [Adjusting the Brightness, Color Saturation, and Greyscale of an Image]()
+
 
 **[Canva AI Features](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-AI-%E2%80%90-Table-of-Contents)**
