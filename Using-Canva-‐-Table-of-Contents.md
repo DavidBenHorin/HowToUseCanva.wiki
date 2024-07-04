@@ -17,7 +17,7 @@
 6. [Animating Your Text](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Animating-Your-Text)
 7. [Adding Fonts to Your Canva from the Internet](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Adding-Fonts-to-Your-Canva-from-the-Internet)
 
-## Managing and Enhancing Images and Videos:
+## Managing and Enhancing Images and Videos
 1. [Use Your Own Photos to Make a Design Template](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Use-Your-Own-Photos-to-Make-a-Design-Template)
 2. [Accessing Multiple Libraries of Photos and Graphics for Your Design](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Accessing-Multiple-Libraries-of-Photos-and-Graphics-for-your-Design)
 3. [Adjusting the Brightness, Color Saturation, and Greyscale of an Image](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Adjusting-the-Brightness,-Color-Saturation,-and-Greyscale-of-an-Image)
