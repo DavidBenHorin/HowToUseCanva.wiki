@@ -6,7 +6,7 @@ You can take any font from anywhere and include it in your Canva work.
 
 **Step 3**:  In the new menu, click **Add Your Brand Fonts** in the **Fonts** option.
 
-![](https://github.com/DavidBenHorin/HowToUseCanva/blob/11262aef97c73e2544beed429aa9eafc6ba5e89b/adding-fonts-to-canva-1.png)
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/11262aef97c73e2544beed429aa9eafc6ba5e89b/adding-fonts-to-canva-1.png" width="300" >
 
 **Step 4**: You will be guided to a new menu. At the top right of this menu, there is a + plus sign for you to add a new font. Click on it. 
 
