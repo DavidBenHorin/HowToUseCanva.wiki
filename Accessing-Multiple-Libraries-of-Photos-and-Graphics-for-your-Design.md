@@ -6,7 +6,7 @@ You can also go to your **uploads** tab and bring up live pictures you have.
 
 When you click **Elements**, there is an **AI Image Generator** at the top of the window that appears. Simply enter in the text and it will become an image. 
 
-![](https://github.com/DavidBenHorin/HowToUseCanva/blob/11262aef97c73e2544beed429aa9eafc6ba5e89b/accessing-multiple-libraries-of-photos-1.png)
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/11262aef97c73e2544beed429aa9eafc6ba5e89b/accessing-multiple-libraries-of-photos-1.png" width="300">
 
 You can also go to Canva’s photo site to search for photos and download them to re-upload them into your **Uploads** in your Canva Canvas page. [https://www.canva.com/photos/free](https://www.canva.com/photos/free).
 
