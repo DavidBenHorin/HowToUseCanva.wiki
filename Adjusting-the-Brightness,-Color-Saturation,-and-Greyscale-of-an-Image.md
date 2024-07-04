@@ -6,6 +6,8 @@ You can take any image and make it brighter, more colorful, even transform it in
 
 <img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/11262aef97c73e2544beed429aa9eafc6ba5e89b/adjusting-brightness-color-greyscale-1.png" width="400">
 
+![](https://github.com/DavidBenHorin/HowToUseCanva/blob/11262aef97c73e2544beed429aa9eafc6ba5e89b/adjusting-brightness-color-greyscale-1.png)
+
 **Step 3**: Once you click on the image element, click on **Edit Image** at the top left of the page. A new window will appear to the left of your Canva Design area. 
 
 **Step 4**: In the new menu, look up top. You will be in the area called **Effects**. Click on the middle tab called **Adjust**. A panel will appear that enables you to adjust multiple aspects of your image, from brightness, tint, greyscale, and more. 
