@@ -4,7 +4,9 @@ You can take any image and make it brighter, more colorful, even transform it in
 
 **Step 2**: Click on the image inside the Canva Design page. 
 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/11262aef97c73e2544beed429aa9eafc6ba5e89b/adjusting-brightness-color-greyscale-1.png" width="900">
+<p align="image">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/11262aef97c73e2544beed429aa9eafc6ba5e89b/adjusting-brightness-color-greyscale-1.png" width="600">
+</p>
 
 ![](https://github.com/DavidBenHorin/HowToUseCanva/blob/11262aef97c73e2544beed429aa9eafc6ba5e89b/adjusting-brightness-color-greyscale-1.png)
 
