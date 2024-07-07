@@ -9,13 +9,13 @@ You can find **templates for everything**. It can be a mug, a postcard, a t-shir
 **Step 2**: Click in the search field at the top. Once you do, you will see a text field with two buttons underneath. Be sure to first click on the button that says “**Templates**.”
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/28cc5f380a662b52751be2f655b59212150f7ba1/working-with-templates-1.png" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/28cc5f380a662b52751be2f655b59212150f7ba1/working-with-templates-1.png" width="600">
 </p>
 
 **Step 3**: Enter what you want into the search field. I typed in “*Real Estate Advertisement*”
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/28cc5f380a662b52751be2f655b59212150f7ba1/working-with-templates-2.png" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/28cc5f380a662b52751be2f655b59212150f7ba1/working-with-templates-2.png" width="600">
 </p>
 
 Before I even hit return, Canva tells me that there are over 134,900 templates I can choose from. Under the **Suggested Templates** option are real examples of what you can use. 
@@ -23,7 +23,7 @@ Before I even hit return, Canva tells me that there are over 134,900 templates I
 I will hit return, and Canva will give me more live options.
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/28cc5f380a662b52751be2f655b59212150f7ba1/working-with-templates-3.png" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/28cc5f380a662b52751be2f655b59212150f7ba1/working-with-templates-3.png" width="600">
 </p>
 
 Notice that now, you have 134,960 templates to choose from. 
