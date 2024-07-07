@@ -14,7 +14,9 @@ Upload your picture in the prompt itself, and ask it for advice in your prompt.
 
 Here is the picture I am using,
 
-![](https://github.com/DavidBenHorin/HowToUseCanva/blob/a2d5e09db141b15db1997be61fe2f606f190ff51/use-chatgtp-canvagpt-1.png)
+<p align="center"> 
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/a2d5e09db141b15db1997be61fe2f606f190ff51/use-chatgtp-canvagpt-1.png">
+</p>
 
 Add your prompt:
 
@@ -36,6 +38,8 @@ In your Canva Canvas page, tailor your template to your specific needs.
 
 I will choose the first option and replace the picture with my chocolate rabbit along with some other simple changes to the basic template. 
 
-![](https://github.com/DavidBenHorin/HowToUseCanva/blob/a2d5e09db141b15db1997be61fe2f606f190ff51/use-chatgtp-canvagpt-4.png)
+<p align="center"> 
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/a2d5e09db141b15db1997be61fe2f606f190ff51/use-chatgtp-canvagpt-4.png">
+</p>
 
 **[Return to Canva AI Table of Contents](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-AI-%E2%80%90-Table-of-Contents)**
