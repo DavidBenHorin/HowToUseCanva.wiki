@@ -14,4 +14,6 @@ Instead of selecting a template, you can upload an image, and Canva will create 
 
 Click **Use in a New Design**. Use the search box that appears to choose the template you want to create with this image. Once you decide, Canva will open a Canvas page with the image inside that is ideal for your type of design. 
 
-**[Return to Table of Contents](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents)**
+<h3 align="center">
+<a href="https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents">Return to Canva Table of Contents</a>
+</h3>
