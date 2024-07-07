@@ -2,7 +2,9 @@ Instead of selecting a template, you can upload an image, and Canva will create 
 
 **Step 1**: At the canva.com home page, click on the **Create a Design** button in the top right corner. A new window will appear. 
 
-![](https://github.com/DavidBenHorin/HowToUseCanva/blob/11262aef97c73e2544beed429aa9eafc6ba5e89b/upload-a-photo-for-a-template-1.png)
+<p align="center"> 
+<img src-"https://github.com/DavidBenHorin/HowToUseCanva/blob/11262aef97c73e2544beed429aa9eafc6ba5e89b/upload-a-photo-for-a-template-1.png">
+</p>
 
 **Step 2**: At the drop-down menu, click the “**Import File**” option. Your local drive will open. Choose the image file you want. 
 
