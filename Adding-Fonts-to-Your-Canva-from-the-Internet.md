@@ -29,5 +29,7 @@ The next time you look for fonts on your standard dashboard in your Canvas page,
 ![](https://github.com/DavidBenHorin/HowToUseCanva/blob/11262aef97c73e2544beed429aa9eafc6ba5e89b/adding-fonts-to-canva-4.png)
 
 <h3>
-<a href="https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents"><span style="text-align: center;">Return to Table of Contents</span></a>
+<span style="text-align: center;">
+<a href="https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents">Return to Table of Contents</a>
+</span>
 </h3>
