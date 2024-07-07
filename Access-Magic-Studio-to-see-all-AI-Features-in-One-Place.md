@@ -25,4 +25,6 @@ The options for using the **Magic Studio** will appear on the left side of the s
 
 ![](https://github.com/DavidBenHorin/HowToUseCanva/blob/525ac6e3cba67d6697200b491ea329bacb705ac4/canva-ai-find-features-2.png)
 
-**[Return to Canva AI Table of Contents](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-AI-%E2%80%90-Table-of-Contents)**
+<h3 align="center">
+<a href="https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-AI-%E2%80%90-Table-of-Contents">Return to Canva AI Table of Contents</a>
+</h3>
