@@ -14,4 +14,6 @@ The animation menu will appear to the left of your Canvas Design.
 
 Note – at the top of this menu is also a tab for **page animations**, check it out!
 
-[Return to Table of Contents](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents)
+<h3 align="center">
+<a href="https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents">Return to Canva Table of Contents</a>
+</h3>
