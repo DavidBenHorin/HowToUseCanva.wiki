@@ -34,4 +34,6 @@ Place your picture in any photo, and you will be given a new set of templates to
 At this point, you can choose the post you want. Click on it, and it will appear in a project canvas for you to edit and enhance as you see fit. 
 
 
-**[Return to Canva AI Table of Contents](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-AI-%E2%80%90-Table-of-Contents)**
+<h3 align="center">
+<a href="https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-AI-%E2%80%90-Table-of-Contents">Return to Canva AI Table of Contents</a>
+</h3>
