@@ -14,10 +14,14 @@ This is simply the page with your design. On the left side, there will be option
 
 Select the option you want.
 
-![](https://github.com/DavidBenHorin/HowToUseCanva/blob/7c88b7c70f5958a8d7913d0ae820898c013801ae/resize-your-design-orientation-2.png)
+<p align="center">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/7c88b7c70f5958a8d7913d0ae820898c013801ae/resize-your-design-orientation-2.png">
+</p>
 
 **Step 4**: Once Canva resizes your design to fit new specifications, you might have to resize some elements inside your design, notably text elements.
 
 Make sure to check that everything is still in its place.
 
-[Return to Table of Contents](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents)
+<h3 align="center">
+<a href="https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents">Return to Canva Table of Contents</a>
+</h3>
