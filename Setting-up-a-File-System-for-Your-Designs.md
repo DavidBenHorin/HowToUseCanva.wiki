@@ -4,7 +4,9 @@ Start by going to the following page: [https://www.canva.com/projects](https://w
 
 Click on the option “**Folders**” which is highlighted in green:
 
-![](https://github.com/DavidBenHorin/HowToUseCanva/blob/1f76d43b12d3afd2f9a3331353d8b5041aa9c4e0/setting-up-a-file-system-1.png)
+<p align="center">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/1f76d43b12d3afd2f9a3331353d8b5041aa9c4e0/setting-up-a-file-system-1.png">
+</p>
 
 You will be directed to the folders page. 
 
@@ -24,4 +26,6 @@ To move them to a folder, hover over the small image of the design with your mou
 
 ![](https://github.com/DavidBenHorin/HowToUseCanva/blob/1f76d43b12d3afd2f9a3331353d8b5041aa9c4e0/setting-up-a-file-system-3.png)
 
-[Return to Table of Contents](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents)
+<h3 align="center">
+<a href="https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents">Return to Canva Table of Contents</a>
+</h3>
