@@ -23,7 +23,9 @@ You have four options to choose from. At the far left, there is an arrow prompti
 
 Just above the first option is a drop-down button called **Media**. You can click on it, and it will give you a drop-down window to upload a photo. 
 
-![](https://github.com/DavidBenHorin/HowToUseCanva/blob/f0d0580d4da7b6895a74c459e707500195cb7762/magic-studio-homepage-ai-prompts-3.png)
+<p align="center"> 
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/f0d0580d4da7b6895a74c459e707500195cb7762/magic-studio-homepage-ai-prompts-3.png">
+</p>
 
 Place your picture in any photo, and you will be given a new set of templates to choose from, with your picture featured in each template. 
 
