@@ -4,4 +4,6 @@
 
 ![](https://github.com/DavidBenHorin/HowToUseCanva/blob/9c9f099e72b9a2f0d0c6981edc68ff4860e39973/undo-a-mistake.png)
 
-[Return to Table of Contents](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents)
+<h3 align="center">
+<a href="https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents">Return to Canva Table of Contents</a>
+</h3>
