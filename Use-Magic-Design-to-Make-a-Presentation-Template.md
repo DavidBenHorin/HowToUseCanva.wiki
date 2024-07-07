@@ -25,4 +25,6 @@ The URL is: [https://chatgpt.com/g/g-alKfVrz9K-canva](https://chatgpt.com/g/g-al
 
 **Step 3**: Choose which prompt you want. NOTE: You can take pieces of multiple options or you can use these choices as inspiration for another, more focused prompt. 
 
-**[Return to Canva AI Table of Contents](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-AI-%E2%80%90-Table-of-Contents)**
+<h3 align="center">
+<a href="https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-AI-%E2%80%90-Table-of-Contents">Return to Canva AI Table of Contents</a>
+</h3>
