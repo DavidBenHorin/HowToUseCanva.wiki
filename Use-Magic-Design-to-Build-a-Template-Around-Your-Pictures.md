@@ -28,4 +28,6 @@ As you can see here, you have lots of templates to choose from:
 <img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/7441eb2a3ad2c31ea3201a9cf4728d8ddd2d9dc4/build-a-template-around-your-pictures-4.png">
 </p>
 
-**[Return to Canva AI Table of Contents](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-AI-%E2%80%90-Table-of-Contents)**
+<h3 align="center">
+<a href="https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-AI-%E2%80%90-Table-of-Contents">Return to Canva AI Table of Contents</a>
+</h3>
