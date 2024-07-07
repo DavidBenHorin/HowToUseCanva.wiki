@@ -15,4 +15,6 @@ You can take any image and make it brighter, more colorful, even transform it in
 You can also leave it up to Canva to adjust the photo by clicking the button at the top of the panel called **Auto-adjust**. 
 
 
-**[Return to Table of Contents](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents)**
+<h3 align="center">
+<a href="https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents">Return to Canva Features Table of Contents</a>
+</h3>
