@@ -28,6 +28,6 @@ The next time you look for fonts on your standard dashboard in your Canvas page,
 
 ![](https://github.com/DavidBenHorin/HowToUseCanva/blob/11262aef97c73e2544beed429aa9eafc6ba5e89b/adding-fonts-to-canva-4.png)
 
-<p style="text-align: center;">
-### [Return to Table of Contents](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents) ###
-</p>
+<h3 style="text-align: center;">
+[Return to Table of Contents](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents)
+</h3>
