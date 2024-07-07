@@ -15,4 +15,6 @@ You can also go to Canva’s photo site to search for photos and download them t
 You can even go to *other free picture sites like pexels.com and upload their pictures to Canva and work with them*. 
 
 
-**[Return to Table of Contents](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents)**
+<h3 align="center">
+<a href="https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents">Return to Canva Table of Contents</a>
+</h3>
