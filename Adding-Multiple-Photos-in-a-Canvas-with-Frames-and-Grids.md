@@ -5,7 +5,7 @@ Click **Elements** in your canvas.
 Scroll down to find **Grids and Frames** in the **Elements** menu. 
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/8fe9b28ca983dbe33fab313b71a65704fb3f3ae2/adding-multiple-images-1.png" width="600">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/8fe9b28ca983dbe33fab313b71a65704fb3f3ae2/adding-multiple-images-1.png" width="400">
 </p>
 
 A grid is the *entire canvas*. When you click, the entire canvas will be one image (the example on the left in the illustration above), two images side by side, one image above another image, or many more options they offer. 
