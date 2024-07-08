@@ -1,7 +1,7 @@
 Go to the https://www.canva.com/ homepage and click **Templates** at the left sidebar. 
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/8fe9b28ca983dbe33fab313b71a65704fb3f3ae2/design-a-presentation-1.png" width="600">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/8fe9b28ca983dbe33fab313b71a65704fb3f3ae2/design-a-presentation-1.png" width="800">
 </p>
 
 In the middle of the next screen, click the **Presentations** tab. 
@@ -15,7 +15,7 @@ There are also keywords for just about any occasion or situation you can think o
 When you choose your template, you can start to customize. This screen says it all:
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/8fe9b28ca983dbe33fab313b71a65704fb3f3ae2/design-a-presentation-2.png" width="600">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/8fe9b28ca983dbe33fab313b71a65704fb3f3ae2/design-a-presentation-2.png" width="800">
 </p>
 
 On the left, you have all the types of pages to choose from. On the right is the Design Canvas for the current page. As always, the canvas is filled with all the elements of the page that you can manage. 
