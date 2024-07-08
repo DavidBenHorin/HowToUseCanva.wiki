@@ -15,7 +15,7 @@ For now, let’s make a video.
 Let’s break down the Design Canvas you are directed to for video:
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/8fe9b28ca983dbe33fab313b71a65704fb3f3ae2/creating-animations-or-videos-2.png" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/8fe9b28ca983dbe33fab313b71a65704fb3f3ae2/creating-animations-or-videos-2.png" width="600">
 </p>
 
 
