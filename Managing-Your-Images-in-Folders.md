@@ -5,7 +5,11 @@ Simply go to the **Projects** menu item from the home page or from the left side
 Here, you can create folders and put your designs into folders by drag and drop. 
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/8fe9b28ca983dbe33fab313b71a65704fb3f3ae2/managing-your-images-in-folders-1.png" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/8fe9b28ca983dbe33fab313b71a65704fb3f3ae2/managing-your-images-in-folders-1.png" width="300">
 </p>
 
 You can see up top, right under the search bar, options for designs, folders, and images. You can call files and move files as you need to. 
+
+<p align="center"> 
+<img src="" width="400">
+</p>
