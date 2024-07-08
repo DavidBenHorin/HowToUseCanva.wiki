@@ -9,7 +9,7 @@ In the drop-down menu that appears, click the **template** mode.
 Enter in the search field: t-shirts. 
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/8fe9b28ca983dbe33fab313b71a65704fb3f3ae2/make-mugs-or-tshirts.png" width="600">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/8fe9b28ca983dbe33fab313b71a65704fb3f3ae2/make-mugs-or-tshirts.png" width="500">
 </p>
 
 Make your own T-shirt design, or use this link to check out thousands of templates: 
