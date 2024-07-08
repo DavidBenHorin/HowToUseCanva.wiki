@@ -21,6 +21,15 @@
 1. [Use Your Own Photos to Make a Design Template](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Use-Your-Own-Photos-to-Make-a-Design-Template)
 2. [Accessing Multiple Libraries of Photos and Graphics for Your Design](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Accessing-Multiple-Libraries-of-Photos-and-Graphics-for-your-Design)
 3. [Adjusting the Brightness, Color Saturation, and Greyscale of an Image](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Adjusting-the-Brightness,-Color-Saturation,-and-Greyscale-of-an-Image)
+4. [Adding Multiple Photos in a Canvas with Frames and Grids]()
+5. [Managing Your Images in Folders]()
+6. [Creating Animations or Videos]()
+7. [Design a Presentation]()
+
+## Exporting Your Work
+1. [Exporting Your File]()
+2. [Make Mugs or T-Shirts]()
+
 
 <h3 align="center">
 <a href="https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-AI-%E2%80%90-Table-of-Contents">See Table of Contents for Canva AI Features</a>
