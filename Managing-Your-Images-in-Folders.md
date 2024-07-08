@@ -10,6 +10,6 @@ Here, you can create folders and put your designs into folders by drag and drop.
 
 You can see up top, right under the search bar, options for designs, folders, and images. You can call files and move files as you need to. 
 
-<p align="center"> 
-<img src="" width="400">
-</p>
+<h3 align="center">
+<a href="https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents">Return to Canva Table of Contents</a>
+</h3>
