@@ -5,13 +5,13 @@ When you open up templates for banners, social media posts, and presentations, y
 **Step 1**: Go to: [https://www.canva.com/brand](https://www.canva.com/brand). You can either choose a Brand Kit you already made or click “**Add New**” to set a new one up.     
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/dbf55b488fcaa19ea005ce4ff0a6f7c2de543872/set-up-a-brand-kit-1.png" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/dbf55b488fcaa19ea005ce4ff0a6f7c2de543872/set-up-a-brand-kit-1.png" width="800">
 </p>
 
 Here, you have several options to set up your brand kit. 
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/dbf55b488fcaa19ea005ce4ff0a6f7c2de543872/set-up-a-brand-kit-2.png" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/dbf55b488fcaa19ea005ce4ff0a6f7c2de543872/set-up-a-brand-kit-2.png" width="600">
 </p>
 
 Take a look at the left sidebar. You can set up standard logos, colors, fonts, photos, graphics, and more. By entering this standard information, you can call it to your designs to maintain consistency with your brand. 
