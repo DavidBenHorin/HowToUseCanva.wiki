@@ -1,6 +1,4 @@
-At this Canva page, you can choose from hundreds of professional resumes:
-
-[Canva Resume Tempaltes](https://www.canva.com/resumes/templates/?ancestorBranches=business)
+At this Canva page, you can choose from hundreds of professional resumes: **[Canva Resume Tempaltes](https://www.canva.com/resumes/templates/?ancestorBranches=business)**
 
 <p align="center"> 
 <img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/dbf55b488fcaa19ea005ce4ff0a6f7c2de543872/create-resumes-in-canva-1.png" width="600">
