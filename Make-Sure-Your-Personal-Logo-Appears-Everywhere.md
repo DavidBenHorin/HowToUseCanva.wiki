@@ -13,7 +13,7 @@ First, you need to add your logo to Canva, then, you need to call it on demand.
 **Step 4**: Upload the logos you want to appear on your design projects. 
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/dbf55b488fcaa19ea005ce4ff0a6f7c2de543872/put-your-personal-logo-everywhere-1.png" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/dbf55b488fcaa19ea005ce4ff0a6f7c2de543872/put-your-personal-logo-everywhere-1.png" width="250">
 </p>
 
 **Calling Your Logo On Demand**
@@ -25,7 +25,7 @@ First, you need to add your logo to Canva, then, you need to call it on demand.
 **Step 3**: In the **Logos** section, you will see thumbnail versions of all the logos you previously added. Pick the one you want to see in your Canvas. Like any element on a Canvas, you can move it around, resize it, and make edits. 
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/dbf55b488fcaa19ea005ce4ff0a6f7c2de543872/put-your-personal-logo-everywhere-2.png" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/dbf55b488fcaa19ea005ce4ff0a6f7c2de543872/put-your-personal-logo-everywhere-2.png" width="700">
 </p>
 
 <h3 align="center">
