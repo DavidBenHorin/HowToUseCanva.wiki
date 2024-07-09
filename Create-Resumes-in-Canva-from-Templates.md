@@ -3,7 +3,7 @@ At this Canva page, you can choose from hundreds of professional resumes:
 [Canva Resume Tempaltes](https://www.canva.com/resumes/templates/?ancestorBranches=business)
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/dbf55b488fcaa19ea005ce4ff0a6f7c2de543872/create-resumes-in-canva-1.png" width="700">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/dbf55b488fcaa19ea005ce4ff0a6f7c2de543872/create-resumes-in-canva-1.png" width="600">
 </p>
 
 **Note the filters up top!** You can reduce the 12,864 options to exactly what you want by clicking filters for style, theme, and color. 
