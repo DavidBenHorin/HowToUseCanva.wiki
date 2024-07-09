@@ -3,7 +3,7 @@ At this Canva page, you can choose from hundreds of professional resumes:
 [Canva Resume Tempaltes](https://www.canva.com/resumes/templates/?ancestorBranches=business)
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/dbf55b488fcaa19ea005ce4ff0a6f7c2de543872/create-resumes-in-canva-1.png" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/dbf55b488fcaa19ea005ce4ff0a6f7c2de543872/create-resumes-in-canva-1.png" width="700">
 </p>
 
 **Note the filters up top!** You can reduce the 12,864 options to exactly what you want by clicking filters for style, theme, and color. 
@@ -11,7 +11,7 @@ At this Canva page, you can choose from hundreds of professional resumes:
 I chose an elegant style, a business theme, that includes a grey color. Now, I have 940 specific templates to choose from. 
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/dbf55b488fcaa19ea005ce4ff0a6f7c2de543872/create-resumes-in-canva-2.png" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/dbf55b488fcaa19ea005ce4ff0a6f7c2de543872/create-resumes-in-canva-2.png" width="600">
 </p>
 
 A resume is a template. Simply choose the one you want, and it will become a Design Canvas where every part of the resume is an element you can adjust. Check the purple border at the top center of this resume. That’s my clicking on this element. 
