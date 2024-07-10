@@ -11,7 +11,7 @@ CanvaAI has its own open chat called **Magic Write** where you can prompt it to 
 To search all of the **Docs** templates, go to the **[Canva Docs Templates page](https://www.canva.com/docs/templates/)**.  
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/08694409d771e9910df77a6550b91cf160cbdfaf/magic-write-for-ai-text-1.png" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/08694409d771e9910df77a6550b91cf160cbdfaf/magic-write-for-ai-text-1.png" width="800">
 </p>
 
 You start out with over 1,100 templates to choose from, but by using the filters, you can bring it down to exactly what you want, and a smaller set to select your **docs template**. 
@@ -19,7 +19,7 @@ You start out with over 1,100 templates to choose from, but by using the filters
 Let’s choose a thank you letter.
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/08694409d771e9910df77a6550b91cf160cbdfaf/magic-write-for-ai-text-2.png" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/08694409d771e9910df77a6550b91cf160cbdfaf/magic-write-for-ai-text-2.png" width="600">
 </p>
 
 Note the “+” plus sign to the left of the text. Click on it for a menu to appear giving you access to the **Magic Write** function. 
@@ -31,13 +31,13 @@ Note the “+” plus sign to the left of the text. Click on it for a menu to ap
 Click on the **Magic Write** option to see the following.
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/08694409d771e9910df77a6550b91cf160cbdfaf/magic-write-for-ai-text-4.png" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/08694409d771e9910df77a6550b91cf160cbdfaf/magic-write-for-ai-text-4.png" width="600">
 </p>
 
 Enter in your prompt and click **Generate**. 
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/08694409d771e9910df77a6550b91cf160cbdfaf/magic-write-for-ai-text-5.png" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/08694409d771e9910df77a6550b91cf160cbdfaf/magic-write-for-ai-text-5.png" width="600">
 </p>
 
 Canva AI will give you an answer, along with an **Insert** button to put this text into your document as it’s own text element. 
