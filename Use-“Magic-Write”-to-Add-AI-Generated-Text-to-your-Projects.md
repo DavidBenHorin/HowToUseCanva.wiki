@@ -47,3 +47,7 @@ Canva AI will give you an answer, along with an **Insert** button to put this te
 </p>
 
 **NOTE**: If you have ChatGPT, you might want to make the same prompt in their AI platform and compare results to find the best one that suits your needs.  
+
+<h3 align="center">
+<a href="https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-AI-%E2%80%90-Table-of-Contents">Return to Canva AI Features Table of Contents</a>
+</h3>
