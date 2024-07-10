@@ -7,7 +7,7 @@ Use the Canva AI toolset to clean up your text, improve it, or change the tone.
 **Step 3**: A menu will appear giving you all sorts of options on what you can do with your highlighted text. Canva AI will rewrite your text according to the option you choose. 
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/08694409d771e9910df77a6550b91cf160cbdfaf/magic-write-for-to-spruce-up-text-1.png" width="800">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/08694409d771e9910df77a6550b91cf160cbdfaf/magic-write-for-to-spruce-up-text-1.png" width="600">
 </p>
 
 You can take long text in a text element and shorten it. You can remake the tone of any piece of text inside your document.  
