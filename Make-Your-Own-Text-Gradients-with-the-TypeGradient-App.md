@@ -21,7 +21,7 @@ You will be directed to it’s main page.
 Simply type in some text and this app will create a color gradient and style based on what you want. 
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/08694409d771e9910df77a6550b91cf160cbdfaf/text-gradients-3.png" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/08694409d771e9910df77a6550b91cf160cbdfaf/text-gradients-3.png" width="300">
 </p>
 
 Type in the text up top. 
