@@ -43,7 +43,7 @@ Enter in your prompt and click **Generate**.
 Canva AI will give you an answer, along with an **Insert** button to put this text into your document as it’s own text element. 
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/08694409d771e9910df77a6550b91cf160cbdfaf/magic-write-for-ai-text-6.png" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/08694409d771e9910df77a6550b91cf160cbdfaf/magic-write-for-ai-text-6.png" width="600">
 </p>
 
 **NOTE**: If you have ChatGPT, you might want to make the same prompt in their AI platform and compare results to find the best one that suits your needs.  
