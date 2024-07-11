@@ -7,13 +7,13 @@ The URL is: [https://chatgpt.com/g/g-alKfVrz9K-canva](https://chatgpt.com/g/g-al
 **Step 2**: Enter your prompt. 
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/f4c8ee59bebb52084bb37071a31cbdbf531a2e2e/the-ultiamte-prompt-hack-1.png" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/f4c8ee59bebb52084bb37071a31cbdbf531a2e2e/the-ultiamte-prompt-hack-1.png" width="800">
 </p>
 
 You can also ask it for advice on how to make the best **text to image** prompts. 
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/f4c8ee59bebb52084bb37071a31cbdbf531a2e2e/the-ultiamte-prompt-hack-2.png" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/f4c8ee59bebb52084bb37071a31cbdbf531a2e2e/the-ultiamte-prompt-hack-2.png" width="800">
 </p>
 
 **Step 3**: Choose which prompt you want. 
