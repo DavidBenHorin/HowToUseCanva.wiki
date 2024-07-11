@@ -5,14 +5,14 @@ Using this app, you can apply any type of style to your images.
 **Step 2**: in the text field up top, enter **Photostylist**
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/f4c8ee59bebb52084bb37071a31cbdbf531a2e2e/using-the-photostylist-app-1.png" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/f4c8ee59bebb52084bb37071a31cbdbf531a2e2e/using-the-photostylist-app-1.png" width="300">
 </p>
 
 **Step 3**: If you don’t have this app in your account, click on the app to install it. If you have it, click on the app to access it. 
 Here is the home screen:
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/f4c8ee59bebb52084bb37071a31cbdbf531a2e2e/using-the-photostylist-app-2.png" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/f4c8ee59bebb52084bb37071a31cbdbf531a2e2e/using-the-photostylist-app-2.png" width="300">
 </p>
 
 **Step 4**: Upload your “original image” into the app. 
