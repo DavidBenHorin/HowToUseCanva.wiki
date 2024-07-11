@@ -12,6 +12,12 @@
 2. [Use “Magic Write” to Spruce Up the Text Inside Your Designs](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Use-%E2%80%9CMagic-Write%E2%80%9D-to-Spruce-Up-the-Text-Inside-Your-Designs)
 3. [Make Your Own Text Gradients with the TypeGradient App](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Make-Your-Own-Text-Gradients-with-the-TypeGradient-App)
 
+## Creating and Transforming Images
+
+1. [Use Canva AI to Make a Text to Image Picture](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Use-Canva-AI-to-Make-a-Text-to-Image-Picture)
+2. [The Ultimate HACK to Prompts](https://github.com/DavidBenHorin/HowToUseCanva/wiki/The-Ultimate-HACK-to-Prompts)
+3. [Use Photostylist App to Change the Style of an Image](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Use-Photostylist-App-to-Change-the-Style-of-an-Image)
+4. [Use Animeify App to turn any picture into an Anime character](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Use-Animeify-App-to-turn-any-picture-into-an-Anime-character)
 
 <h3 align="center">
 <a href="https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents">See Table of Contents for Canva Design Features</a>
