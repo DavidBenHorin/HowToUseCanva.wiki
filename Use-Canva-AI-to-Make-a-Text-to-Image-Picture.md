@@ -15,7 +15,7 @@ If you need to access this application, click on the “**Discover**” option u
 In the search box, enter “**AI Image Gen**” and click on the app icon to add to your account. Once you use your **AI Image Gen** app for the first time, it will always be on your left sidebar, right at the bottom.
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/f4c8ee59bebb52084bb37071a31cbdbf531a2e2e/canva-ai-text-to-image-2.png" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/f4c8ee59bebb52084bb37071a31cbdbf531a2e2e/canva-ai-text-to-image-2.png" width="300">
 </p>
 
 The app is merely a text box for your image prompt. 
