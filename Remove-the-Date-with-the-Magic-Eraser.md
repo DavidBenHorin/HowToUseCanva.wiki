@@ -7,7 +7,7 @@ Use the “**Magic Eraser**,” you can now remove the dates.
 **Step 1**: Open a Design Canvas and place an image on it, like this:
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/2b92af97494c77bfd1be2f28a948bb98fe2b9684/remove-the-date-magic-eraser-1.png" width="700">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/2b92af97494c77bfd1be2f28a948bb98fe2b9684/remove-the-date-magic-eraser-1.png" width="600">
 </p>
 
 **Step 2**: Click on the image and press the **Edit Image** in the top left corner. 
@@ -25,13 +25,13 @@ Use the “**Magic Eraser**,” you can now remove the dates.
 **Step 4**: Using the brush, go over the date. Press **Erase** to the left. 
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/2b92af97494c77bfd1be2f28a948bb98fe2b9684/remove-the-date-magic-eraser-4.png" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/2b92af97494c77bfd1be2f28a948bb98fe2b9684/remove-the-date-magic-eraser-4.png" width="600">
 </p>
 
 The date is gone. You cannot even see where Canva AI replaced the space made empty by the erase. 
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/2b92af97494c77bfd1be2f28a948bb98fe2b9684/remove-the-date-magic-eraser-5.png" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/2b92af97494c77bfd1be2f28a948bb98fe2b9684/remove-the-date-magic-eraser-5.png" width="600">
 </p>
 
 
