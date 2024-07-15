@@ -19,6 +19,10 @@
 3. [Use Photostylist App to Change the Style of an Image](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Use-Photostylist-App-to-Change-the-Style-of-an-Image)
 4. [Use Animeify App to turn any picture into an Anime character](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Use-Animeify-App-to-turn-any-picture-into-an-Anime-character)
 
+## Using AI to Edit Your Images ##
+
+1.
+
 <h3 align="center">
 <a href="https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents">See Table of Contents for Canva Design Features</a>
 </h3>
