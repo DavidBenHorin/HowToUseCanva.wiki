@@ -17,7 +17,7 @@ It's kind of like rearranging all the elements without changing them by updating
 When you are in project canvas mode, click **Design** on the left side. Make sure you are in the **Styles** tab. 
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/2b92af97494c77bfd1be2f28a948bb98fe2b9684/rearrange-styles-in-a-canvas-3.png" width="250">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/2b92af97494c77bfd1be2f28a948bb98fe2b9684/rearrange-styles-in-a-canvas-3.png" width="300">
 </p>
 
 You can click the new **color combinations** up top, or **color palettes** and Canva AI will update the entire canvas to fit the new bundled styles. You can choose **font sets** to reorder the font styles. 
