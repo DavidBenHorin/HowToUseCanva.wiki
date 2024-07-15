@@ -3,7 +3,7 @@ Did you know that you can erase any part of a picture, and Canva AI will extrapo
 **Step 1**: Open a Design Canvas, call up an image, and click on it. 
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/2b92af97494c77bfd1be2f28a948bb98fe2b9684/edit-with-magic-erasure-1.png" width="800">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/2b92af97494c77bfd1be2f28a948bb98fe2b9684/edit-with-magic-erasure-1.png" width="600">
 </p>
 
 **Step 2**: in the top left corner, click on the button **Edit Image**. In the menu that appears, click **Magic Eraser**. 
@@ -21,7 +21,7 @@ To the right, you have a dial to set the size of your eraser. It’s called **Br
 Let’s remove the beret. 
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/2b92af97494c77bfd1be2f28a948bb98fe2b9684/edit-with-magic-erasure-4.png" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/2b92af97494c77bfd1be2f28a948bb98fe2b9684/edit-with-magic-erasure-4.png" width="700">
 </p>
 
 Once you have covered what you want removed, click **Erase** on the left. 
