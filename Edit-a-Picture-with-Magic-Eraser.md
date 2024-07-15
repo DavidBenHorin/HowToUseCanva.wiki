@@ -21,7 +21,7 @@ To the right, you have a dial to set the size of your eraser. It’s called **Br
 Let’s remove the beret. 
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/2b92af97494c77bfd1be2f28a948bb98fe2b9684/edit-with-magic-erasure-4.png" width="700">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/2b92af97494c77bfd1be2f28a948bb98fe2b9684/edit-with-magic-erasure-4.png" width="800">
 </p>
 
 Once you have covered what you want removed, click **Erase** on the left. 
