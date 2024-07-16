@@ -5,13 +5,13 @@
 You can find the **Magic Edit** button by clicking on the image, then top right the **Edit Photo** button, then, in the **Magic Studio** area, the **Magic Edit** button. 
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/89ab1aa986215d52c7ca35e1f189cccdbe64f894/text-to-edit-1.png" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/89ab1aa986215d52c7ca35e1f189cccdbe64f894/text-to-edit-1.png" width="600">
 </p>
 
 You will receive the following menu:
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/89ab1aa986215d52c7ca35e1f189cccdbe64f894/text-to-edit-2.png" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/89ab1aa986215d52c7ca35e1f189cccdbe64f894/text-to-edit-2.png" width="300">
 </p>
 
 By setting the brush size and using it, you are using the magic eraser, removing objects from the photo and using Canva AI to deduce what should be there once the object is off stage. 
@@ -25,7 +25,7 @@ You are **telling Canva AI what you want *in the place you just erased***.
 Once you state what you want, Canva AI gives you four options and the option to regenerate more options. 
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/89ab1aa986215d52c7ca35e1f189cccdbe64f894/text-to-edit-3.png" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/89ab1aa986215d52c7ca35e1f189cccdbe64f894/text-to-edit-3.png" width="300">
 </p>
 
 I’ll choose #4. 
