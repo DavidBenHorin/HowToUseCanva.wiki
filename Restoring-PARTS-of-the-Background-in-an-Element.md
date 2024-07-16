@@ -24,21 +24,28 @@ Let’s see how it works:
 
 You will notice that the background of the image itself is gone, but the lower background of the psychedelic design is still there.  
 
-https://github.com/DavidBenHorin/HowToUseCanva/blob/89ab1aa986215d52c7ca35e1f189cccdbe64f894/restoring-parts-of-the-background-in-an-element-4.png
-https://github.com/DavidBenHorin/HowToUseCanva/blob/89ab1aa986215d52c7ca35e1f189cccdbe64f894/restoring-parts-of-the-background-in-an-element-5.png
-https://github.com/DavidBenHorin/HowToUseCanva/blob/89ab1aa986215d52c7ca35e1f189cccdbe64f894/restoring-parts-of-the-background-in-an-element-6.png
+**Step 4**: Go back to the **BG Remover** button. You will see a small circle inside the button with some “dials,” click on it to restore all or some parts of the image’s background you just erased. 
 
 <p align="center"> 
-<img src="" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/89ab1aa986215d52c7ca35e1f189cccdbe64f894/restoring-parts-of-the-background-in-an-element-4.png" width="800">
 </p>
 
-<p align="center"> 
-<img src="" width="400">
-</p>
+**Step 5**: Use the tools in this panel to restore and re-erase parts of your background. 
 
 <p align="center"> 
-<img src="" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/89ab1aa986215d52c7ca35e1f189cccdbe64f894/restoring-parts-of-the-background-in-an-element-5.png" width="800">
 </p>
+
+At the left, decide if you want to restore or erase. Right below, set the size of the brush you will use to restore or erase. 
+
+Once you are set, start to “paint” the image. If you are set to **restore**, whatever you “paint” will restore the background. Let’s have the owl stand on its own image’s background while the rest is the lower “psychedelic” layer. 
+
+<p align="center"> 
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/89ab1aa986215d52c7ca35e1f189cccdbe64f894/restoring-parts-of-the-background-in-an-element-6.png" width="800">
+</p>
+
+We painted the bottom and restored the image’s background for the bottom quarter of the Design Canvas. For the rest, we kept the image’s background erased and let the psychedelic remain. 
+
 
 <h3 align="center">
 <a href="https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-AI-%E2%80%90-Table-of-Contents">Return to Canva AI Features Table of Contents</a>
