@@ -26,6 +26,13 @@
 3. [Remove the Date with the Magic Eraser](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Remove-the-Date-with-the-Magic-Eraser)
 4. [Automatically Rearrange Styles throughout Your Canvas](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Automatically-Rearrange-Styles-throughout-Your-Canvas)
 5. [Removing the Background ](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Removing-the-Background)
+6. 
+7. 
+8. 
+
+## Audio and Video Options with AI ##
+
+1. 
 
 <h3 align="center">
 <a href="https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents">See Table of Contents for Canva Design Features</a>
