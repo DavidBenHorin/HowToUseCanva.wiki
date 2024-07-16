@@ -35,13 +35,13 @@ You can get **really creative**.
 You can take a woman wearing one hat:
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/89ab1aa986215d52c7ca35e1f189cccdbe64f894/a-rabbits-lollypop-ears-4.png" width="600">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/89ab1aa986215d52c7ca35e1f189cccdbe64f894/a-rabbits-lollypop-ears-4.png" width="500">
 </p>
 
 And give her a different hat:
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/89ab1aa986215d52c7ca35e1f189cccdbe64f894/a-rabbits-lollypop-ears-5.png" width="600">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/89ab1aa986215d52c7ca35e1f189cccdbe64f894/a-rabbits-lollypop-ears-5.png" width="500">
 </p>
 
 
