@@ -26,13 +26,13 @@
 3. [Remove the Date with the Magic Eraser](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Remove-the-Date-with-the-Magic-Eraser)
 4. [Automatically Rearrange Styles throughout Your Canvas](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Automatically-Rearrange-Styles-throughout-Your-Canvas)
 5. [Removing the Background ](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Removing-the-Background)
-6. 
-7. 
-8. 
+6. [Restoring PARTS of the Background in an Element](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Restoring-PARTS-of-the-Background-in-an-Element)
+7. [Edit a Picture with Magic Edit Combining the Magic Eraser and the Text to Image Function](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Edit-a-Picture-with-Magic-Edit-Combining-the-Magic-Eraser-and-the-Text-to-Image-Function)
+8. [Giving a Rabbit Lollypop Ears using Magic Edit]()
 
 ## Audio and Video Options with AI ##
 
-1. 
+1. [Use the Murf AI app to Create an Instant Voiceover]()
 
 <h3 align="center">
 <a href="https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents">See Table of Contents for Canva Design Features</a>
