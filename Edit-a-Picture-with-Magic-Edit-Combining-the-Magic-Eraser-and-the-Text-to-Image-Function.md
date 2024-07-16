@@ -24,17 +24,17 @@ You are **telling Canva AI what you want *in the place you just erased***.
 
 Once you state what you want, Canva AI gives you four options and the option to regenerate more options. 
 
+<p align="center"> 
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/89ab1aa986215d52c7ca35e1f189cccdbe64f894/text-to-edit-3.png" width="400">
+</p>
 
-https://github.com/DavidBenHorin/HowToUseCanva/blob/89ab1aa986215d52c7ca35e1f189cccdbe64f894/text-to-edit-3.png
-https://github.com/DavidBenHorin/HowToUseCanva/blob/89ab1aa986215d52c7ca35e1f189cccdbe64f894/text-to-edit-4.png
-
-
-
-
+I’ll choose #4. 
 
 <p align="center"> 
-<img src="" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/89ab1aa986215d52c7ca35e1f189cccdbe64f894/text-to-edit-4.png" width="400">
 </p>
+
+Using creativity and imagination can really rev up your images. 
 
 
 <h3 align="center">
