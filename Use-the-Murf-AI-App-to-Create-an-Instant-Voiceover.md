@@ -21,7 +21,7 @@ Click on it, and the following left panel will appear. You have three people to 
 Then you have dials to adjust the **speed** and **pitch**. 
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/89ab1aa986215d52c7ca35e1f189cccdbe64f894/murf-ai-3.png" width="400">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/89ab1aa986215d52c7ca35e1f189cccdbe64f894/murf-ai-3.png" width="250">
 </p>
 
 For presentations, this can be epic. 
