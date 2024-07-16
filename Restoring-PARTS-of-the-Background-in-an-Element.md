@@ -41,7 +41,7 @@ At the left, decide if you want to restore or erase. Right below, set the size o
 Once you are set, start to “paint” the image. If you are set to **restore**, whatever you “paint” will restore the background. Let’s have the owl stand on its own image’s background while the rest is the lower “psychedelic” layer. 
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/89ab1aa986215d52c7ca35e1f189cccdbe64f894/restoring-parts-of-the-background-in-an-element-6.png" width="800">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/89ab1aa986215d52c7ca35e1f189cccdbe64f894/restoring-parts-of-the-background-in-an-element-6.png" width="700">
 </p>
 
 We painted the bottom and restored the image’s background for the bottom quarter of the Design Canvas. For the rest, we kept the image’s background erased and let the psychedelic remain. 
