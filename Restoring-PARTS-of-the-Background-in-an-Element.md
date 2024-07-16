@@ -1,3 +1,12 @@
+Not only can you **[remove a background](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Removing-the-Background)** using Canva AI, you can selectively restore it – but only in the places you want. 
+
+This is super useful when you want an element to “stand” on a solid background while introducing a new background for the rest of the Design. You can literally layer multiple backgrounds on a single page. 
+
+Let’s see how it works:
+
+Step 1: Open a Design Canvas and add any background you want. I chose a psychedelic type from the 1960s. 
+
+
 <p align="center"> 
 <img src="" width="400">
 </p>
