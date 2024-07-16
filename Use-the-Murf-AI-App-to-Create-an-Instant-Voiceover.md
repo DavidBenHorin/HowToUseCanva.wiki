@@ -5,7 +5,7 @@ You can use the **Murf AI App** to choose from several people to give a voiceove
 Let’s start here:
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/89ab1aa986215d52c7ca35e1f189cccdbe64f894/murf-ai-1.png" width="700">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/89ab1aa986215d52c7ca35e1f189cccdbe64f894/murf-ai-1.png" width="600">
 </p>
 
 On the right, you have some text. This is part of a general presentation. 
