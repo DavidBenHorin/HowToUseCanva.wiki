@@ -33,6 +33,12 @@
 ## Audio and Video Options with AI ##
 
 1. [Use the Murf AI app to Create an Instant Voiceover](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Use-the-Murf-AI-App-to-Create-an-Instant-Voiceover)
+2. 
+
+## Turning Objects and Text into Distinct Properties ##
+
+1. 
+2. 
 
 <h3 align="center">
 <a href="https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents">See Table of Contents for Canva Design Features</a>
