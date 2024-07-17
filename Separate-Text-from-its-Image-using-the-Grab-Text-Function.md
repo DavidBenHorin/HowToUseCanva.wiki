@@ -14,7 +14,7 @@ Using the **Grab Text** function, you can take any poster and rip out text so yo
 **Step 3**: Click on the **Grab Text** button at the panel on the left. 
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/7bdfa23bdb6c3dd96ae4333e39eac663119389f2/grab-text-2.png" width="600">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/7bdfa23bdb6c3dd96ae4333e39eac663119389f2/grab-text-2.png" width="800">
 </p>
 
 **Step 4**: Click on the text you want to grab out of the image layer into its own element, and then click **Grab** in the left side panel. 
