@@ -33,12 +33,12 @@
 ## Audio and Video Options with AI ##
 
 1. [Use the Murf AI app to Create an Instant Voiceover](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Use-the-Murf-AI-App-to-Create-an-Instant-Voiceover)
-2. 
+2. [Use Magic Morph to Change Elements and Make them Come to Life](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Use-Magic-Morph-to-Change-Elements-and-Make-them-Come-to-Life)
 
 ## Turning Objects and Text into Distinct Properties ##
 
-1. 
-2. 
+1. [Separate Foreground and Background using the Magic Grab](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Separate-Foreground-and-Background-using-the-Magic-Grab)
+2. [Separate Text from its Image using the Grab Text function](https://github.com/DavidBenHorin/HowToUseCanva/wiki/Separate-Text-from-its-Image-using-the-Grab-Text-Function)
 
 <h3 align="center">
 <a href="https://github.com/DavidBenHorin/HowToUseCanva/wiki/Using-Canva-%E2%80%90-Table-of-Contents">See Table of Contents for Canva Design Features</a>
