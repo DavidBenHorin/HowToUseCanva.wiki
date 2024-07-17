@@ -5,7 +5,7 @@ You can take any element on a Canvas and change it into anything you like using 
 **NOTE**: If “everything” is in a single picture, like the one below, use the **Magic Grab** feature in the **Magic Studio** to separate the main foreground from the background into their own distinct elements.
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/7bdfa23bdb6c3dd96ae4333e39eac663119389f2/magic-morph-1.png" width="600">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/7bdfa23bdb6c3dd96ae4333e39eac663119389f2/magic-morph-1.png" width="400">
 </p>
 
 **Step 2**: Click on the element you want to change. 
