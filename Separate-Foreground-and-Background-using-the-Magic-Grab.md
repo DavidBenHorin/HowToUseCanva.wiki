@@ -13,7 +13,7 @@ You can literally take a picture with many layers to it, and separate them, movi
 **Step 3**: In the panel that appears, click **Magic Grab**.
 
 <p align="center"> 
-<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/7bdfa23bdb6c3dd96ae4333e39eac663119389f2/magic-grab-2.png" width="600">
+<img src="https://github.com/DavidBenHorin/HowToUseCanva/blob/7bdfa23bdb6c3dd96ae4333e39eac663119389f2/magic-grab-2.png" width="800">
 </p>
 
 **Step 4**: Hover over the element you want to grab out of the picture. In our case, it’s the rabbit. We want to make it smaller relative to the grass and the carrot. 
